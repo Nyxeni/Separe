@@ -1,0 +1,306 @@
+/* ─────────────────────────── Gallery ───────────────────────────
+   A mosaic of both rooms. Every tile is a button that opens the lightbox. */
+
+.gallery {
+  padding: var(--section-pad) var(--gutter);
+  background: var(--ink);
+}
+
+.gallery__head {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(1rem, 4vw, 4rem);
+  align-items: end;
+  max-width: 80rem;
+  margin: 0 auto clamp(2rem, 5vw, 3.5rem);
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--cream-faint);
+}
+
+.gallery__title {
+  font-family: var(--font-it);
+  font-style: italic;
+  font-weight: 400;
+  font-size: var(--step-5);
+  font-variation-settings: 'opsz' 96;
+  line-height: 1;
+}
+
+.gallery__head p {
+  justify-self: end;
+  max-width: 28rem;
+  text-align: right;
+  font-family: var(--font-jp);
+  font-weight: 300;
+  color: var(--cream-muted);
+}
+
+/* ── Mosaic ── */
+.mosaic {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: clamp(11rem, 18vw, 16rem);
+  grid-auto-flow: dense;
+  gap: clamp(0.5rem, 1.2vw, 1rem);
+  max-width: 80rem;
+  margin-inline: auto;
+}
+
+.mosaic__item {
+  position: relative;
+  min-height: 0;
+  overflow: hidden;
+  background: var(--ink-soft);
+}
+
+.mosaic__item--a {
+  grid-column: span 2;
+}
+
+.mosaic__item--b,
+.mosaic__item--e {
+  grid-row: span 2;
+}
+
+.mosaic__item--f {
+  grid-column: span 2;
+}
+
+.mosaic__btn {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+}
+
+.mosaic__btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition:
+    transform 0.8s var(--ease-out),
+    filter 0.5s;
+}
+
+.mosaic__btn:hover img,
+.mosaic__btn:focus-visible img {
+  transform: scale(1.045);
+  filter: brightness(0.82);
+}
+
+.mosaic__btn:focus-visible {
+  outline: 2px solid var(--cream);
+  outline-offset: -4px;
+}
+
+.mosaic__caption {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 2rem 0.9rem 0.75rem;
+  background: linear-gradient(to top, rgb(0 0 0 / 0.75), transparent);
+  font-family: var(--font-jp);
+  font-size: var(--step--1);
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  opacity: 0;
+  transform: translateY(0.5rem);
+  transition:
+    opacity 0.35s var(--ease-out),
+    transform 0.35s var(--ease-out);
+  pointer-events: none;
+}
+
+.mosaic__item:hover .mosaic__caption,
+.mosaic__item:focus-within .mosaic__caption {
+  opacity: 1;
+  transform: none;
+}
+
+/* ─────────────────────────── Lightbox ─────────────────────────── */
+.lightbox {
+  width: 100vw;
+  max-width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  max-height: 100dvh;
+  margin: 0;
+  padding: clamp(3.5rem, 6vw, 4.5rem) clamp(1rem, 6vw, 6rem) clamp(1.5rem, 4vw, 2.5rem);
+  border: 0;
+  background: transparent;
+  color: var(--cream);
+  overflow: hidden;
+}
+
+.lightbox[open] {
+  display: grid;
+  place-items: center;
+  animation: lightbox-in 0.35s var(--ease-out);
+}
+
+.lightbox::backdrop {
+  background: rgb(0 0 0 / 0.93);
+}
+
+.lightbox__figure {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: 0.9rem;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+
+.lightbox__img {
+  justify-self: center;
+  align-self: center;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.lightbox__caption {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--cream-faint);
+}
+
+.lightbox__text {
+  font-family: var(--font-it);
+  font-style: italic;
+  font-size: 1.05rem;
+}
+
+.lightbox__count {
+  font-family: var(--font-jp);
+  font-size: var(--step--1);
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  color: var(--cream-muted);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.lightbox__btn {
+  position: absolute;
+  top: 50%;
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  padding: 0;
+  border: 1px solid var(--cream-faint);
+  border-radius: 50%;
+  background: rgb(0 0 0 / 0.5);
+  transform: translateY(-50%);
+  transition:
+    border-color 0.25s,
+    background-color 0.25s;
+}
+
+.lightbox__btn:hover,
+.lightbox__btn:focus-visible {
+  border-color: var(--cream);
+  background: rgb(0 0 0 / 0.8);
+}
+
+.lightbox__prev {
+  left: clamp(0.5rem, 2vw, 1.5rem);
+}
+
+.lightbox__next {
+  right: clamp(0.5rem, 2vw, 1.5rem);
+}
+
+.lightbox__btn svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.lightbox__close {
+  position: absolute;
+  top: 0.9rem;
+  right: clamp(0.75rem, 2vw, 1.5rem);
+  min-height: 2.75rem;
+  padding: 0.4rem 1rem;
+  border: 1px solid var(--cream-faint);
+  background: transparent;
+  font-family: var(--font-jp);
+  font-size: 0.88rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  transition: border-color 0.25s;
+}
+
+.lightbox__close:hover,
+.lightbox__close:focus-visible {
+  border-color: var(--cream);
+}
+
+.lightbox :focus-visible {
+  outline: 2px solid var(--cream);
+  outline-offset: 3px;
+}
+
+@keyframes lightbox-in {
+  from {
+    opacity: 0;
+  }
+}
+
+/* ─────────────────────────── Small screens ─────────────────────────── */
+@media (max-width: 47.99rem) {
+  .gallery__head {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery__head p {
+    justify-self: start;
+    text-align: left;
+  }
+
+  .mosaic {
+    grid-template-columns: 1fr 1fr;
+    grid-auto-rows: 9.5rem;
+  }
+
+  .mosaic__item--a,
+  .mosaic__item--f {
+    grid-column: 1 / -1;
+  }
+
+  /* No hover on touch: keep the captions visible */
+  .mosaic__caption {
+    padding: 1.5rem 0.6rem 0.5rem;
+    font-size: 0.75rem;
+    opacity: 1;
+    transform: none;
+  }
+
+  .lightbox {
+    padding: 4rem 0.75rem 1.25rem;
+  }
+
+  .lightbox__btn {
+    top: auto;
+    bottom: 4.5rem;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mosaic__btn img,
+  .mosaic__caption {
+    transition: none;
+  }
+
+  .lightbox[open] {
+    animation: none;
+  }
+}

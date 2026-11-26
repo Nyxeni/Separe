@@ -1,0 +1,703 @@
+/* ─────────────────────────── Story sections ───────────────────────────
+   Intro on ink with the seam that runs out of the hero, then the two rooms:
+   Sala Rossa in barolo and Bodoni, Kuro in black and Zen Kaku. */
+
+/* ─────────────────────────── Intro ─────────────────────────── */
+.intro {
+  padding: var(--section-pad) var(--gutter);
+  background: var(--ink);
+  overflow: hidden;
+}
+
+.intro__seam {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 1px;
+  height: clamp(3rem, 8vw, 6rem);
+  background: linear-gradient(to bottom, var(--cream), transparent);
+  opacity: 0.85;
+}
+
+.intro__title {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(1rem, 3vw, 3rem);
+  max-width: 72rem;
+  margin-inline: auto;
+  font-weight: 400;
+  line-height: 1.05;
+}
+
+.intro__title-it {
+  justify-self: end;
+  text-align: right;
+  font-family: var(--font-it);
+  font-style: italic;
+  font-size: var(--step-5);
+  font-variation-settings: 'opsz' 96;
+}
+
+.intro__title-jp {
+  justify-self: start;
+  align-self: end;
+  font-family: var(--font-jp);
+  font-size: var(--step-4);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.intro__body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(1.5rem, 5vw, 5rem);
+  max-width: 72rem;
+  margin: clamp(2.5rem, 6vw, 4.5rem) auto 0;
+}
+
+.intro__body > p {
+  max-width: 34rem;
+  color: var(--cream-muted);
+}
+
+.intro__para--it {
+  justify-self: end;
+  text-align: right;
+  font-family: var(--font-it);
+  font-size: 1.12rem;
+  line-height: 1.75;
+}
+
+.intro__para--jp {
+  font-size: 0.98rem;
+  font-weight: 300;
+  line-height: 1.85;
+}
+
+.intro__statement {
+  max-width: 44rem;
+  margin: clamp(3rem, 7vw, 5.5rem) auto 0;
+  padding-top: 2rem;
+  border-top: 1px solid var(--cream-faint);
+  text-align: center;
+  font-family: var(--font-it);
+  font-style: italic;
+  font-size: var(--step-2);
+  line-height: 1.35;
+  text-wrap: balance;
+}
+
+/* ── Three ways to dine ── */
+.ways {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  max-width: 72rem;
+  margin: clamp(3rem, 7vw, 5rem) auto 0;
+  padding: 0;
+  list-style: none;
+  background: var(--cream-faint);
+  border: 1px solid var(--cream-faint);
+}
+
+.way {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  overflow: hidden;
+}
+
+.way--it {
+  background: var(--barolo);
+}
+
+.way--jp {
+  background: var(--ink);
+}
+
+.way--both {
+  background: linear-gradient(to right, var(--barolo) 50%, var(--ink) 50%);
+}
+
+.way__name {
+  font-weight: 400;
+  font-size: var(--step-2);
+  line-height: 1.1;
+}
+
+.way--it .way__name {
+  font-family: var(--font-it);
+  font-style: italic;
+}
+
+.way--jp .way__name {
+  font-family: var(--font-jp);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+.way--both .way__name {
+  font-family: var(--font-it);
+  font-style: italic;
+}
+
+.way__kanji {
+  position: absolute;
+  top: 0.5rem;
+  right: 1rem;
+  font-family: var(--font-jp);
+  font-size: 4.5rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--cream-faint);
+  pointer-events: none;
+}
+
+.way__text {
+  color: var(--cream-muted);
+  font-size: 0.95rem;
+}
+
+.way__when {
+  margin-top: auto;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--cream-faint);
+  font-size: var(--step--1);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+}
+
+/* ─────────────────────────── Sala Rossa ─────────────────────────── */
+.italian {
+  padding: var(--section-pad) var(--gutter);
+  background: var(--barolo);
+  font-family: var(--font-it);
+}
+
+.italian__lead {
+  display: grid;
+  grid-template-columns: 7fr 5fr;
+  grid-template-areas:
+    'main copy'
+    'fire copy';
+  gap: clamp(1.5rem, 4vw, 4rem);
+  max-width: 80rem;
+  margin-inline: auto;
+}
+
+.italian__main-img {
+  grid-area: main;
+}
+
+.italian__fire {
+  grid-area: fire;
+  width: 72%;
+  justify-self: end;
+}
+
+.italian__main-img img,
+.italian__fire img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.italian__copy {
+  grid-area: copy;
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.italian__title {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-weight: 400;
+  font-style: italic;
+  font-size: var(--step-5);
+  font-variation-settings: 'opsz' 96;
+  line-height: 1;
+}
+
+.italian__subtitle {
+  font-family: var(--font-jp);
+  font-style: normal;
+  font-size: var(--step--1);
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--cream-muted);
+}
+
+.italian__copy > p {
+  max-width: 34rem;
+  font-size: 1.08rem;
+  line-height: 1.75;
+  color: var(--cream-muted);
+}
+
+.italian__quote {
+  margin-top: 0.5rem;
+  padding-left: 1.25rem;
+  border-left: 1px solid var(--cream);
+}
+
+.italian__quote p {
+  font-style: italic;
+  font-size: var(--step-1);
+  line-height: 1.4;
+}
+
+.italian__quote footer {
+  margin-top: 0.6rem;
+  font-family: var(--font-jp);
+  font-size: var(--step--1);
+  letter-spacing: 0.08em;
+  color: var(--cream-muted);
+}
+
+/* ── Dishes ── */
+.italian__dishes {
+  max-width: 80rem;
+  margin: clamp(4rem, 9vw, 7rem) auto 0;
+}
+
+.italian__dishes-title {
+  margin-bottom: clamp(1.5rem, 3vw, 2.5rem);
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--cream-faint);
+  font-weight: 400;
+  font-style: italic;
+  font-size: var(--step-3);
+}
+
+.dish-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: start;
+  gap: clamp(1rem, 2.5vw, 2rem);
+}
+
+.dish {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.dish img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.dish--tall img {
+  aspect-ratio: 3 / 4.6;
+}
+
+.dish--square img {
+  aspect-ratio: 1;
+}
+
+.dish--wide img {
+  aspect-ratio: 3 / 2;
+}
+
+.dish:nth-child(even) {
+  margin-top: clamp(2rem, 6vw, 5rem);
+}
+
+.dish__text {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.25rem 1rem;
+}
+
+.dish__name {
+  font-weight: 400;
+  font-style: italic;
+  font-size: var(--step-1);
+  line-height: 1.2;
+}
+
+.dish__price {
+  grid-column: 2;
+  grid-row: 1;
+  font-family: var(--font-jp);
+  font-size: 0.92rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+.dish__desc {
+  grid-column: 1 / -1;
+  color: var(--cream-muted);
+  font-size: 0.98rem;
+  line-height: 1.6;
+}
+
+/* ── Wine ── */
+.italian__wine {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  max-width: 80rem;
+  margin: clamp(4rem, 9vw, 7rem) auto 0;
+  background: var(--barolo-deep);
+}
+
+.italian__wine img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.italian__wine-text {
+  padding: clamp(1.5rem, 4vw, 3.5rem);
+}
+
+.italian__wine-text h3 {
+  font-weight: 400;
+  font-style: italic;
+  font-size: var(--step-3);
+  line-height: 1.1;
+}
+
+.italian__wine-text p {
+  margin-top: 1rem;
+  max-width: 32rem;
+  color: var(--cream-muted);
+  font-size: 1.05rem;
+  line-height: 1.75;
+}
+
+/* ─────────────────────────── Kuro ─────────────────────────── */
+.japanese {
+  padding: var(--section-pad) var(--gutter);
+  background: var(--ink);
+  font-family: var(--font-jp);
+  overflow: hidden;
+}
+
+.japanese__head {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(1.5rem, 4vw, 4rem);
+  align-items: end;
+  max-width: 80rem;
+  margin-inline: auto;
+}
+
+.japanese__kanji {
+  position: absolute;
+  top: 50%;
+  right: -2%;
+  transform: translateY(-50%);
+  font-size: clamp(10rem, 30vw, 24rem);
+  font-weight: 700;
+  line-height: 1;
+  color: var(--ink-soft);
+  pointer-events: none;
+  user-select: none;
+  z-index: 0;
+}
+
+.japanese__title,
+.japanese__copy {
+  position: relative;
+  z-index: 1;
+}
+
+.japanese__title {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  font-size: var(--step-5);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 1;
+}
+
+.japanese__subtitle {
+  font-size: var(--step--1);
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--cream-muted);
+}
+
+.japanese__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.japanese__copy p {
+  max-width: 34rem;
+  color: var(--cream-muted);
+  font-weight: 300;
+  line-height: 1.9;
+}
+
+/* ── Chef ── */
+.japanese__chef {
+  position: relative;
+  max-width: 80rem;
+  margin: clamp(3rem, 7vw, 5rem) auto 0;
+}
+
+.japanese__chef img {
+  width: 100%;
+  aspect-ratio: 21 / 9;
+  object-fit: cover;
+  filter: saturate(0.8) brightness(0.92);
+}
+
+.japanese__chef figcaption {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  writing-mode: vertical-rl;
+  padding: 1rem 0.5rem;
+  background: var(--ink);
+  font-size: var(--step-1);
+  font-weight: 500;
+  letter-spacing: 0.4em;
+}
+
+/* ── Courses ── */
+.japanese__courses {
+  max-width: 80rem;
+  margin: clamp(4rem, 9vw, 7rem) auto 0;
+}
+
+.japanese__courses-title {
+  margin-bottom: clamp(1.5rem, 3vw, 2.5rem);
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--cream-faint);
+  font-size: var(--step-2);
+  font-weight: 500;
+  letter-spacing: 0.06em;
+}
+
+.course-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(1rem, 2.5vw, 2rem);
+}
+
+.course {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.course img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.course--tall {
+  grid-row: span 2;
+}
+
+.course--tall img {
+  flex: 1;
+  aspect-ratio: auto;
+  min-height: 18rem;
+}
+
+.course--close {
+  grid-column: span 2;
+}
+
+.course--close img {
+  aspect-ratio: 16 / 7;
+}
+
+.course__text {
+  display: grid;
+  gap: 0.3rem;
+}
+
+.course__jp {
+  font-size: var(--step--1);
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  color: var(--cream-muted);
+}
+
+.course__name {
+  font-size: var(--step-1);
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  line-height: 1.3;
+}
+
+.course__desc {
+  color: var(--cream-muted);
+  font-size: 0.94rem;
+  font-weight: 300;
+  line-height: 1.75;
+}
+
+/* ── Price ── */
+.japanese__price {
+  max-width: 80rem;
+  margin: clamp(3rem, 7vw, 5rem) auto 0;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--cream);
+}
+
+.japanese__price-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 2rem;
+}
+
+.japanese__price-label {
+  font-size: var(--step-1);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+.japanese__price-value {
+  font-size: var(--step-4);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1;
+}
+
+.japanese__price-note {
+  margin-top: 0.75rem;
+  max-width: 40rem;
+  color: var(--cream-muted);
+  font-size: 0.92rem;
+  font-weight: 300;
+}
+
+/* ─────────────────────────── Small screens ─────────────────────────── */
+@media (max-width: 47.99rem) {
+  .intro__title,
+  .intro__body {
+    grid-template-columns: 1fr;
+  }
+
+  .intro__title-it,
+  .intro__para--it {
+    justify-self: start;
+    text-align: left;
+  }
+
+  .intro__title-jp {
+    justify-self: end;
+  }
+
+  .intro__para--jp {
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--cream-faint);
+  }
+
+  .intro__statement {
+    font-size: var(--step-1);
+  }
+
+  .ways {
+    grid-template-columns: 1fr;
+  }
+
+  .italian__lead {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      'main'
+      'copy'
+      'fire';
+  }
+
+  .italian__fire {
+    width: 80%;
+  }
+
+  .dish-list {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .dish:nth-child(even) {
+    margin-top: 2.5rem;
+  }
+
+  .dish__text {
+    grid-template-columns: 1fr;
+  }
+
+  .dish__price {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .italian__wine {
+    grid-template-columns: 1fr;
+  }
+
+  .japanese__head {
+    grid-template-columns: 1fr;
+  }
+
+  .japanese__kanji {
+    top: 0;
+    transform: none;
+    font-size: 12rem;
+  }
+
+  .japanese__chef img {
+    aspect-ratio: 4 / 3;
+  }
+
+  .japanese__chef figcaption {
+    top: 0.75rem;
+    right: 0.75rem;
+    font-size: 1rem;
+  }
+
+  .course-list {
+    grid-template-columns: 1fr;
+  }
+
+  .course--tall {
+    grid-row: auto;
+  }
+
+  .course--tall img {
+    aspect-ratio: 4 / 5;
+    min-height: 0;
+  }
+
+  .course--close {
+    grid-column: auto;
+  }
+
+  .course--close img {
+    aspect-ratio: 3 / 2;
+  }
+}
+
+@media (min-width: 48rem) and (max-width: 63.99rem) {
+  .dish-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .course-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .course--close {
+    grid-column: 1 / -1;
+  }
+}

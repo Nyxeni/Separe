@@ -1,0 +1,483 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e3]:
+    - navigation "Main" [ref=e4]:
+      - list [ref=e5]:
+        - listitem [ref=e6]:
+          - link "La Sala" [ref=e7] [cursor=pointer]:
+            - /url: "#italian"
+        - listitem [ref=e8]:
+          - link "Kuro" [ref=e9] [cursor=pointer]:
+            - /url: "#japanese"
+        - listitem [ref=e10]:
+          - link "Menu" [ref=e11] [cursor=pointer]:
+            - /url: "#menu"
+      - link "Séparé, back to top" [ref=e12] [cursor=pointer]:
+        - /url: "#top"
+        - generic [aria-hidden] [ref=e13]: Séparé
+        - generic [aria-hidden] [ref=e14]: Séparé
+      - list [ref=e15]:
+        - listitem [ref=e16]:
+          - link "Gallery" [ref=e17] [cursor=pointer]:
+            - /url: "#gallery"
+        - listitem [ref=e18]:
+          - link "Visit" [ref=e19] [cursor=pointer]:
+            - /url: "#visit"
+        - listitem [ref=e20]:
+          - link "Reserve" [ref=e21] [cursor=pointer]:
+            - /url: "#reserve"
+  - main [ref=e22]:
+    - region "Séparé" [ref=e23]:
+      - generic [ref=e24]:
+        - generic [ref=e25]:
+          - img "Nigiri laid out on a dark slate at the Kuro counter"
+          - paragraph [aria-hidden]: 鮨と麺
+          - generic [ref=e26]:
+            - heading "Ten seats, one knife." [level=2] [ref=e27]
+            - paragraph [ref=e28]: An omakase counter of hinoki wood upstairs. Kenji Arimura serves eighteen courses of fish from the morning boats, and closes every night with a bowl of shio ramen.
+            - link "Explore the counter" [ref=e29] [cursor=pointer]:
+              - /url: "#japanese"
+        - generic [ref=e30]:
+          - img "Fresh tagliatelle on a floured wooden board in the Sala Rossa kitchen"
+          - paragraph [aria-hidden]: Sala Rossa
+          - generic [ref=e31]:
+            - heading "Slow fires, long tables." [level=2] [ref=e32]
+            - paragraph [ref=e33]: Hand-rolled pasta, wood-fired ragù and Barolo by the glass in a red dining room on the ground floor, where Chiara Bellandi cooks the way her grandmother did in Emilia.
+            - link "Explore la cucina" [ref=e34] [cursor=pointer]:
+              - /url: "#italian"
+        - heading "Séparé" [level=1]:
+          - generic [aria-hidden]: Séparé
+          - generic [aria-hidden]: Séparé
+        - paragraph:
+          - generic: Cucina italiana
+          - generic: 日本料理
+          - generic: Italian and Japanese kitchens,
+          - generic: Milano
+        - slider "Divide the view between the Italian and Japanese kitchens" [ref=e35]
+        - paragraph [aria-hidden]: Drag the line
+    - region "Two worlds. One table." [ref=e39]:
+      - heading "Two worlds. One table." [level=2] [ref=e41]:
+        - generic [ref=e42]: Two worlds.
+        - generic [ref=e43]: One table.
+      - generic [ref=e44]:
+        - paragraph [ref=e45]: Downstairs, a dining room the colour of Barolo, loud with families and the crackle of an oak-fired oven. Plates arrive to be shared and nobody hurries you out.
+        - paragraph [ref=e46]: Upstairs, ten seats around a single plank of hinoki. The room is quiet enough to hear rice being fanned. Each piece is placed in front of you and eaten at once.
+      - paragraph [ref=e47]: "We built one restaurant with two kitchens because the two cuisines care about the same things: a short list of excellent ingredients, the season, and the hands that prepare them."
+      - heading "Ways to dine" [level=3] [ref=e48]
+      - list [ref=e49]:
+        - listitem [ref=e50]:
+          - heading "Sala Rossa" [level=4] [ref=e51]
+          - paragraph [ref=e52]: Italian à la carte for one to eight guests, at lunch and dinner.
+          - paragraph [ref=e53]: Ground floor. Tuesday to Sunday.
+        - listitem [ref=e54]:
+          - heading "黒 Kuro" [level=4] [ref=e55]:
+            - generic: 黒
+            - text: Kuro
+          - paragraph [ref=e56]: Eighteen-course omakase at the counter, for up to four guests.
+          - paragraph [ref=e57]: Upstairs. 18:30 and 21:00 seatings.
+        - listitem [ref=e58]:
+          - heading "One Table" [level=4] [ref=e59]
+          - paragraph [ref=e60]: Seven courses that alternate between both kitchens, served to a single table in the room between them.
+          - paragraph [ref=e61]: Thursday to Saturday at 20:00.
+    - region "Sala Rossa The Italian dining room" [ref=e62]:
+      - generic [ref=e63]:
+        - figure [ref=e64]:
+          - img "Hands cutting sheets of fresh egg pasta on a wooden board" [ref=e65]
+        - generic [ref=e66]:
+          - heading "Sala Rossa The Italian dining room" [level=2] [ref=e67]:
+            - text: Sala Rossa
+            - generic [ref=e68]: The Italian dining room
+          - paragraph [ref=e69]: "Chiara Bellandi grew up above her grandmother's trattoria outside Modena, rolling sfoglia before she could see over the counter. Her menu is short and changes with the market: pasta made every morning, a ragù that cooks for seven hours beside the oven, and fish from Chioggia on the days it is worth buying."
+          - paragraph [ref=e70]: The room seats forty-two at walnut tables under a red lacquered ceiling. Order a little of everything and share it.
+          - blockquote [ref=e71]:
+            - paragraph [ref=e72]: “If the flour, the eggs and the patience are good, the pasta does not need me.”
+            - generic [ref=e73]: Chiara Bellandi, chef of Sala Rossa
+        - figure [ref=e74]:
+          - img "Flames rising from a pan on the kitchen range" [ref=e75]
+      - generic [ref=e76]:
+        - heading "From Chiara's kitchen" [level=3] [ref=e77]
+        - list [ref=e78]:
+          - listitem [ref=e79]:
+            - img "Tagliatelle with a dark, slow-cooked ragù" [ref=e80]
+            - generic [ref=e81]:
+              - heading "Tagliatelle al ragù" [level=4] [ref=e82]
+              - paragraph [ref=e83]: Hand-cut egg pasta, seven-hour beef and pork ragù, Parmigiano aged 30 months.
+              - paragraph [ref=e84]:
+                - generic [ref=e85]: "Price:"
+                - text: €24
+          - listitem [ref=e86]:
+            - img "Spaghetti with clams, parsley and olive oil" [ref=e87]
+            - generic [ref=e88]:
+              - heading "Spaghetti alle vongole" [level=4] [ref=e89]
+              - paragraph [ref=e90]: Clams from the lagoon, white wine, garlic, parsley and Ligurian oil.
+              - paragraph [ref=e91]:
+                - generic [ref=e92]: "Price:"
+                - text: €26
+          - listitem [ref=e93]:
+            - img "Golden saffron risotto in a shallow bowl" [ref=e94]
+            - generic [ref=e95]:
+              - heading "Risotto allo zafferano" [level=4] [ref=e96]
+              - paragraph [ref=e97]: Carnaroli, Navelli saffron, bone-marrow butter. The Milanese classic.
+              - paragraph [ref=e98]:
+                - generic [ref=e99]: "Price:"
+                - text: €28
+          - listitem [ref=e100]:
+            - img "A portion of tiramisù dusted with cocoa" [ref=e101]
+            - generic [ref=e102]:
+              - heading "Tiramisù della nonna" [level=4] [ref=e103]
+              - paragraph [ref=e104]: Savoiardi soaked in espresso, mascarpone whipped by hand, bitter cocoa.
+              - paragraph [ref=e105]:
+                - generic [ref=e106]: "Price:"
+                - text: €12
+      - complementary "Barolo by the glass" [ref=e107]:
+        - img "Red wine being poured into a glass" [ref=e108]
+        - generic [ref=e109]:
+          - heading "Barolo by the glass" [level=3] [ref=e110]
+          - paragraph [ref=e111]: Our cellar holds 340 Italian wines. Every evening we open two older vintages of Barolo and pour them by the glass until the bottles are empty.
+    - region "Kuro The omakase counter" [ref=e112]:
+      - generic [ref=e113]:
+        - paragraph [aria-hidden]: 黒
+        - heading "Kuro The omakase counter" [level=2] [ref=e114]:
+          - text: Kuro
+          - generic [ref=e115]: The omakase counter
+        - generic [ref=e116]:
+          - paragraph [ref=e117]: Kenji Arimura trained for eleven years in Kanazawa before opening a counter of his own. At Kuro he cooks for ten guests a night at each seating, and decides the menu that afternoon once he has seen the fish.
+          - paragraph [ref=e118]: Rice is seasoned with red vinegar and served at body temperature. There is no menu to choose from. Tell us what you do not eat and leave the rest to him.
+      - figure "おまかせ" [ref=e119]:
+        - img "A sushi chef shaping nigiri behind the counter" [ref=e120]
+        - generic [aria-hidden] [ref=e121]: おまかせ
+      - generic [ref=e122]:
+        - heading "Through the evening" [level=3] [ref=e123]
+        - list [ref=e124]:
+          - listitem [ref=e125]:
+            - img "A piece of otoro nigiri lifted with chopsticks" [ref=e126]
+            - generic [ref=e127]:
+              - paragraph [ref=e128]: 大トロ握り
+              - heading "Otoro nigiri" [level=4] [ref=e129]
+              - paragraph [ref=e130]: Bluefin belly, brushed with nikiri and pressed onto warm red-vinegar rice.
+          - listitem [ref=e131]:
+            - img "A bowl of chirashi with sliced raw fish over rice" [ref=e132]
+            - generic [ref=e133]:
+              - paragraph [ref=e134]: ちらし
+              - heading "Chirashi" [level=4] [ref=e135]
+              - paragraph [ref=e136]: The day's cuts scattered over rice, with ikura and shredded shiso.
+          - listitem [ref=e137]:
+            - img "Sliced maki rolls arranged on a plate" [ref=e138]
+            - generic [ref=e139]:
+              - paragraph [ref=e140]: 巻物
+              - heading "Maki" [level=4] [ref=e141]
+              - paragraph [ref=e142]: Hand-rolled at the counter in toasted nori, eaten the moment it is passed to you.
+          - listitem [ref=e143]:
+            - img "A bowl of clear shio ramen with sliced pork and spring onion" [ref=e144]
+            - generic [ref=e145]:
+              - paragraph [ref=e146]: 塩ラーメン
+              - heading "Shio ramen, to close" [level=4] [ref=e147]
+              - paragraph [ref=e148]: A small bowl of clear chicken and kombu broth with thin noodles. Every guest, every night.
+      - generic [ref=e149]:
+        - paragraph [ref=e150]:
+          - generic [ref=e151]: Omakase, eighteen courses
+          - generic [ref=e152]: €145
+        - paragraph [ref=e153]: Sake pairing €70. Seatings at 18:30 and 21:00, Tuesday to Saturday. Sunday lunch at 13:00.
+    - region "Menu" [ref=e154]:
+      - heading "Menu" [level=2] [ref=e155]
+      - generic [ref=e156]:
+        - article [ref=e157]:
+          - generic [ref=e158]:
+            - heading "La Sala" [level=3] [ref=e159]
+            - paragraph [ref=e160]: Lunch and dinner, ground floor
+          - generic [ref=e161]:
+            - heading "Antipasti" [level=4] [ref=e162]
+            - generic [ref=e163]:
+              - generic [ref=e164]:
+                - term [ref=e165]: Vitello tonnato
+                - definition [ref=e166]: Rosé veal, tuna and caper cream
+                - definition [ref=e167]: €16
+              - generic [ref=e168]:
+                - term [ref=e169]: Burrata di Andria
+                - definition [ref=e170]: Roasted datterini, basil oil
+                - definition [ref=e171]: €15
+              - generic [ref=e172]:
+                - term [ref=e173]: Carpaccio di manzo
+                - definition [ref=e174]: Piedmontese beef, rocket, aged Parmigiano
+                - definition [ref=e175]: €18
+          - generic [ref=e176]:
+            - heading "Primi" [level=4] [ref=e177]
+            - generic [ref=e178]:
+              - generic [ref=e179]:
+                - term [ref=e180]: Tagliatelle al ragù
+                - definition [ref=e181]: Seven-hour beef and pork ragù
+                - definition [ref=e182]: €24
+              - generic [ref=e183]:
+                - term [ref=e184]: Cacio e pepe
+                - definition [ref=e185]: Tonnarelli, Pecorino Romano, Tellicherry pepper
+                - definition [ref=e186]: €19
+              - generic [ref=e187]:
+                - term [ref=e188]: Spaghetti alle vongole
+                - definition [ref=e189]: Lagoon clams, white wine, parsley
+                - definition [ref=e190]: €26
+              - generic [ref=e191]:
+                - term [ref=e192]: Risotto allo zafferano
+                - definition [ref=e193]: Navelli saffron, bone-marrow butter
+                - definition [ref=e194]: €28
+          - generic [ref=e195]:
+            - heading "Secondi" [level=4] [ref=e196]
+            - generic [ref=e197]:
+              - generic [ref=e198]:
+                - term [ref=e199]: Ossobuco alla milanese
+                - definition [ref=e200]: Gremolata, saffron risotto
+                - definition [ref=e201]: €36
+              - generic [ref=e202]:
+                - term [ref=e203]: Branzino al forno
+                - definition [ref=e204]: Wood-oven sea bass, lemon, fennel
+                - definition [ref=e205]: €32
+          - generic [ref=e206]:
+            - heading "Dolci" [level=4] [ref=e207]
+            - generic [ref=e208]:
+              - generic [ref=e209]:
+                - term [ref=e210]: Tiramisù della nonna
+                - definition [ref=e211]: Espresso, mascarpone, cocoa
+                - definition [ref=e212]: €12
+              - generic [ref=e213]:
+                - term [ref=e214]: Panna cotta
+                - definition [ref=e215]: Vanilla, aged balsamic, wild strawberries
+                - definition [ref=e216]: €11
+        - article [ref=e217]:
+          - generic [ref=e218]:
+            - heading "Kuro 黒" [level=3] [ref=e219]
+            - paragraph [ref=e220]: The counter, upstairs
+          - generic [ref=e221]:
+            - heading "Omakase" [level=4] [ref=e222]
+            - generic [ref=e223]:
+              - generic [ref=e224]:
+                - term [ref=e225]: Eighteen courses
+                - definition [ref=e226]: Chef's choice from the morning's fish
+                - definition [ref=e227]: €145
+              - generic [ref=e228]:
+                - term [ref=e229]: Sake pairing
+                - definition [ref=e230]: Six junmai and ginjo pours
+                - definition [ref=e231]: €70
+          - generic [ref=e232]:
+            - heading "Sunday lunch, à la carte" [level=4] [ref=e233]
+            - generic [ref=e234]:
+              - generic [ref=e235]:
+                - term [ref=e236]: Shio ramen 塩ラーメン
+                - definition [ref=e237]: Chicken and kombu broth, chashu
+                - definition [ref=e238]: €22
+              - generic [ref=e239]:
+                - term [ref=e240]: Chirashi ちらし
+                - definition [ref=e241]: The day's cuts over seasoned rice
+                - definition [ref=e242]: €34
+              - generic [ref=e243]:
+                - term [ref=e244]: Maki 巻物
+                - definition [ref=e245]: Three hand rolls, toasted nori
+                - definition [ref=e246]: €26
+              - generic [ref=e247]:
+                - term [ref=e248]: Otoro nigiri, two pieces 大トロ
+                - definition [ref=e249]: Bluefin belly, nikiri
+                - definition [ref=e250]: €18
+              - generic [ref=e251]:
+                - term [ref=e252]: Agedashi tofu 揚げ出し豆腐
+                - definition [ref=e253]: Dashi, grated daikon, bonito
+                - definition [ref=e254]: €12
+              - generic [ref=e255]:
+                - term [ref=e256]: Hojicha pudding ほうじ茶プリン
+                - definition [ref=e257]: Roasted green tea, kuromitsu
+                - definition [ref=e258]: €10
+      - article [ref=e259]:
+        - generic [ref=e260]:
+          - heading "One Table" [level=3] [ref=e261]
+          - paragraph [ref=e262]: Seven courses, alternating kitchens. Thursday to Saturday at 20:00, for two to six guests.
+        - list [ref=e263]:
+          - listitem [ref=e264]:
+            - generic [aria-hidden] [ref=e265]: I
+            - generic [ref=e266]: Kombu-cured sea bream, yuzu
+          - listitem [ref=e267]:
+            - generic [aria-hidden] [ref=e268]: II
+            - generic [ref=e269]: Burrata, roasted datterini
+          - listitem [ref=e270]:
+            - generic [aria-hidden] [ref=e271]: III
+            - generic [ref=e272]: Otoro nigiri
+          - listitem [ref=e273]:
+            - generic [aria-hidden] [ref=e274]: IV
+            - generic [ref=e275]: Tagliatelle al ragù
+          - listitem [ref=e276]:
+            - generic [aria-hidden] [ref=e277]: V
+            - generic [ref=e278]: Charcoal-grilled wagyu, wasabi
+          - listitem [ref=e279]:
+            - generic [aria-hidden] [ref=e280]: VI
+            - generic [ref=e281]: Risotto allo zafferano
+          - listitem [ref=e282]:
+            - generic [aria-hidden] [ref=e283]: VII
+            - generic [ref=e284]: Hojicha tiramisù
+        - paragraph [ref=e285]:
+          - generic [ref=e286]: €120 per guest
+          - generic [ref=e287]: Wine and sake pairing €65
+      - paragraph [ref=e288]: Menus change with the season. Tell us about allergies when you book and both kitchens will adapt.
+    - region "The rooms" [ref=e289]:
+      - generic [ref=e290]:
+        - heading "The rooms" [level=2] [ref=e291]
+        - paragraph [ref=e292]: Candlelight and walnut downstairs, slate and hinoki above. Select a photo to see it larger.
+      - list [ref=e293]:
+        - listitem [ref=e294]:
+          - button [ref=e295]:
+            - img "A long table set for dinner in Sala Rossa" [ref=e296]
+          - paragraph: Sala Rossa, set for Saturday
+        - listitem [ref=e297]:
+          - button [ref=e298]:
+            - img "A chef plating a dish with tweezers" [ref=e299]
+          - paragraph: Plating at the pass
+        - listitem [ref=e300]:
+          - button [ref=e301]:
+            - img "Sushi on a dark slate plate" [ref=e302]
+          - paragraph: Kuro, the first course
+        - listitem [ref=e303]:
+          - button [ref=e304]:
+            - img "Glasses and candles on a dinner table" [ref=e305]
+          - paragraph: Candlelight downstairs
+        - listitem [ref=e306]:
+          - button [ref=e307]:
+            - img "Noodles lifted from a bowl with chopsticks" [ref=e308]
+          - paragraph: The closing bowl
+        - listitem [ref=e309]:
+          - button [ref=e310]:
+            - img "A quiet street of wooden houses in Kyoto" [ref=e311]
+          - paragraph: Kyoto, where the counter's wood was cut
+        - listitem [ref=e312]:
+          - button [ref=e313]:
+            - img "A plate of cacio e pepe with cracked black pepper" [ref=e314]
+          - paragraph: Cacio e pepe
+        - listitem [ref=e315]:
+          - button [ref=e316]:
+            - img "An assortment of nigiri on a wooden board" [ref=e317]
+          - paragraph: The hinoki board
+    - region "Reserve a table" [ref=e318]:
+      - generic [ref=e319]:
+        - heading "Reserve a table" [level=2] [ref=e320]
+        - paragraph [ref=e321]: "Choose a room first. The dates, times and party sizes on offer change with it: Kuro has two fixed seatings and One Table runs only Thursday to Saturday."
+        - note [ref=e322]:
+          - strong [ref=e323]: This is a demo.
+          - text: Séparé is a fictional restaurant. The form checks your details but does not send them anywhere, and no table will be booked.
+        - paragraph [ref=e324]: For nine or more guests, or to take over Sala Rossa, write to us at events@separe.example.
+      - generic [ref=e325]:
+        - group "Where would you like to sit?" [ref=e326]:
+          - generic [ref=e328]:
+            - generic [ref=e329] [cursor=pointer]:
+              - radio "Sala Rossa Italian dining room, ground floor. 1 to 8 guests." [ref=e330]
+              - generic [ref=e331]: Sala Rossa
+              - generic [ref=e332]: Italian dining room, ground floor. 1 to 8 guests.
+            - generic [ref=e333] [cursor=pointer]:
+              - radio "Kuro counter Omakase upstairs, 18:30 or 21:00. 1 to 4 guests." [ref=e334]
+              - generic [ref=e335]: Kuro counter
+              - generic [ref=e336]: Omakase upstairs, 18:30 or 21:00. 1 to 4 guests.
+            - generic [ref=e337] [cursor=pointer]:
+              - radio "One Table Both kitchens, Thursday to Saturday at 20:00. 2 to 6 guests." [ref=e338]
+              - generic [ref=e339]: One Table
+              - generic [ref=e340]: Both kitchens, Thursday to Saturday at 20:00. 2 to 6 guests.
+        - generic [ref=e341]:
+          - generic [ref=e342]:
+            - generic [ref=e343]: Date
+            - textbox "Date" [ref=e344]
+            - paragraph [ref=e345]: Closed on Mondays. Up to 90 days ahead.
+          - generic [ref=e346]:
+            - generic [ref=e347]: Time
+            - combobox "Time" [disabled] [ref=e348]:
+              - option "Choose a room and date first" [selected]
+            - paragraph [ref=e349]: Bookings close one hour before.
+          - generic [ref=e350]:
+            - generic [ref=e351]: Guests
+            - combobox "Guests" [ref=e352]:
+              - option "Number of guests" [selected]
+              - option "1 guest"
+              - option "2 guests"
+              - option "3 guests"
+              - option "4 guests"
+              - option "5 guests"
+              - option "6 guests"
+              - option "7 guests"
+              - option "8 guests"
+        - generic [ref=e353]:
+          - generic [ref=e354]:
+            - generic [ref=e355]: Name
+            - textbox "Name" [ref=e356]
+          - generic [ref=e357]:
+            - generic [ref=e358]: Email
+            - textbox "Email" [ref=e359]
+        - generic [ref=e360]:
+          - generic [ref=e361]:
+            - generic [ref=e362]: Phone (optional)
+            - textbox "Phone (optional)" [ref=e363]
+          - generic [ref=e364]:
+            - generic [ref=e365]: Allergies or occasion (optional)
+            - textbox "Allergies or occasion (optional)" [ref=e366]
+            - paragraph [ref=e367]: 0 of 500 characters
+        - generic [ref=e368]:
+          - button "Request a table" [ref=e369] [cursor=pointer]
+          - paragraph [ref=e370]: Demo only. Nothing is sent.
+    - region "Visit" [ref=e371]:
+      - heading "Visit" [level=2] [ref=e372]
+      - generic [ref=e373]:
+        - generic [ref=e374]:
+          - heading "Address" [level=3] [ref=e375]
+          - generic [ref=e376]: Via dei Due Mondi 12 20121 Milano, Italy
+          - paragraph [ref=e377]: Five minutes on foot from Moscova, on the M2 line. Sala Rossa is through the red door, Kuro up the stairs on the left.
+        - generic [ref=e378]:
+          - heading "Contact" [level=3] [ref=e379]
+          - paragraph [ref=e380]:
+            - link "+39 02 5550 1880" [ref=e381] [cursor=pointer]:
+              - /url: tel:+390255501880
+          - paragraph [ref=e382]:
+            - link "tavola@separe.example" [ref=e383] [cursor=pointer]:
+              - /url: mailto:tavola@separe.example
+          - paragraph [ref=e384]: We answer the phone from 11:00 to 18:00, Tuesday to Sunday.
+        - generic [ref=e385]:
+          - heading "Hours" [level=3] [ref=e386]
+          - table "Opening hours" [ref=e387]:
+            - caption [ref=e388]: Opening hours
+            - rowgroup [ref=e389]:
+              - row [ref=e390]:
+                - columnheader "Day" [ref=e391]
+                - columnheader "Lunch" [ref=e392]
+                - columnheader "Dinner" [ref=e393]
+            - rowgroup [ref=e394]:
+              - row [ref=e395]:
+                - rowheader "Tuesday" [ref=e396]
+                - cell "Closed" [ref=e397]
+                - cell "18:30–23:00" [ref=e398]
+              - row [ref=e399]:
+                - rowheader "Wednesday" [ref=e400]
+                - cell "Closed" [ref=e401]
+                - cell "18:30–23:00" [ref=e402]
+              - row [ref=e403]:
+                - rowheader "ThursdayToday" [ref=e404]
+                - cell "Closed" [ref=e405]
+                - cell "18:30–23:00" [ref=e406]
+              - row [ref=e407]:
+                - rowheader "Friday" [ref=e408]
+                - cell "12:30–15:00" [ref=e409]
+                - cell "18:30–23:30" [ref=e410]
+              - row [ref=e411]:
+                - rowheader "Saturday" [ref=e412]
+                - cell "12:30–15:00" [ref=e413]
+                - cell "18:30–23:30" [ref=e414]
+              - row [ref=e415]:
+                - rowheader "Sunday" [ref=e416]
+                - cell "12:30–15:30" [ref=e417]
+                - cell "Closed" [ref=e418]
+              - row [ref=e419]:
+                - rowheader "Monday" [ref=e420]
+                - cell "Closed all day" [ref=e421]
+  - contentinfo [ref=e422]:
+    - generic [aria-hidden] [ref=e423]:
+      - generic [ref=e424]: Séparé
+      - generic [ref=e425]: Séparé
+    - generic [ref=e426]:
+      - paragraph [ref=e427]: Via dei Due Mondi 12, 20121 Milano
+      - paragraph [ref=e428]:
+        - text: "A design concept. Séparé, its chefs and its bookings are fictional. Photography:"
+        - link "Unsplash" [ref=e429] [cursor=pointer]:
+          - /url: https://unsplash.com
+        - text: .
+      - paragraph [ref=e430]:
+        - link "Back to the top" [ref=e431] [cursor=pointer]:
+          - /url: "#top"

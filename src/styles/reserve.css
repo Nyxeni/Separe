@@ -1,0 +1,428 @@
+/* ─────────────────────────── Reserve ───────────────────────────
+   The section takes the colour of the room being booked:
+   Sala Rossa → barolo, Kuro → ink, One Table → both, nothing yet → ink-soft. */
+
+.reserve {
+  padding: var(--section-pad) var(--gutter);
+  background: var(--ink-soft);
+  transition: background-color 0.6s var(--ease-out);
+}
+
+.reserve[data-theme='it'] {
+  background: var(--barolo);
+}
+
+.reserve[data-theme='jp'] {
+  background: var(--ink);
+}
+
+.reserve[data-theme='both'] {
+  background: linear-gradient(to right, var(--barolo) 50%, var(--ink) 50%);
+}
+
+.reserve__intro {
+  max-width: 44rem;
+  margin: 0 auto clamp(2rem, 5vw, 3.5rem);
+  text-align: center;
+}
+
+.reserve__title {
+  font-family: var(--font-it);
+  font-style: italic;
+  font-weight: 400;
+  font-size: var(--step-5);
+  font-variation-settings: 'opsz' 96;
+  line-height: 1;
+}
+
+.reserve__intro > p {
+  margin-top: 1rem;
+  color: var(--cream-muted);
+}
+
+.reserve__demo {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border: 1px dashed var(--cream-faint);
+  font-family: var(--font-jp);
+  font-size: var(--step--1);
+  letter-spacing: 0.04em;
+}
+
+.reserve__demo strong {
+  color: var(--cream);
+  font-weight: 700;
+}
+
+.reserve__groups {
+  font-size: var(--step--1);
+}
+
+/* ─────────────────────────── Form ─────────────────────────── */
+.rform,
+.rconfirm {
+  max-width: 56rem;
+  margin-inline: auto;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  background: rgb(0 0 0 / 0.35);
+  border: 1px solid var(--cream-faint);
+}
+
+.rform {
+  display: grid;
+  gap: clamp(1.25rem, 2.5vw, 1.75rem);
+}
+
+/* ── Error summary ── */
+.rform__summary {
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--error-on-dark);
+  border-left-width: 4px;
+  background: rgb(179 38 30 / 0.15);
+}
+
+.rform__summary:focus-visible {
+  outline: 2px solid var(--cream);
+  outline-offset: 3px;
+}
+
+.rform__summary-title {
+  font-family: var(--font-jp);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.rform__summary-list {
+  display: grid;
+  gap: 0.3rem;
+  margin: 0.6rem 0 0;
+  padding-left: 1.2rem;
+}
+
+.rform__summary-list a {
+  color: var(--error-on-dark);
+}
+
+/* ── Fields ── */
+.rfield {
+  display: grid;
+  align-content: start;
+  gap: 0.45rem;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.rfield__label {
+  padding: 0;
+  font-family: var(--font-jp);
+  font-size: var(--step--1);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.rfield__optional {
+  margin-left: 0.4em;
+  color: var(--cream-muted);
+  font-weight: 300;
+  letter-spacing: 0.04em;
+  text-transform: none;
+}
+
+.rfield__input {
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--cream-faint);
+  border-radius: 0;
+  background: rgb(0 0 0 / 0.45);
+  color: var(--cream);
+  font: inherit;
+  font-family: var(--font-jp);
+  color-scheme: dark;
+  transition:
+    border-color 0.25s,
+    background-color 0.25s;
+}
+
+textarea.rfield__input {
+  min-height: 6rem;
+  resize: vertical;
+}
+
+select.rfield__input {
+  appearance: none;
+  padding-right: 2.5rem;
+  background-image:
+    linear-gradient(45deg, transparent 50%, var(--cream) 50%),
+    linear-gradient(135deg, var(--cream) 50%, transparent 50%);
+  background-position:
+    right 1.1rem center,
+    right 0.75rem center;
+  background-size: 0.35rem 0.35rem;
+  background-repeat: no-repeat;
+}
+
+select.rfield__input option {
+  background: var(--ink);
+  color: var(--cream);
+}
+
+.rfield__input:hover {
+  border-color: var(--cream-muted);
+}
+
+.rfield__input:focus-visible {
+  outline: 2px solid var(--cream);
+  outline-offset: 2px;
+  border-color: var(--cream);
+}
+
+.rfield__input:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.rfield__input[aria-invalid='true'] {
+  border-color: var(--error-on-dark);
+}
+
+.rfield__hint {
+  color: var(--cream-muted);
+  font-size: var(--step--1);
+}
+
+.rfield__error {
+  color: var(--error-on-dark);
+  font-family: var(--font-jp);
+  font-size: var(--step--1);
+  font-weight: 500;
+}
+
+.rfield__error:empty {
+  display: none;
+}
+
+/* ── Rows ── */
+.rform__row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 2vw, 1.5rem);
+}
+
+.rform__row--two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* ── Seating: three cards, one per way of dining ── */
+.seat-options {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(0.6rem, 1.5vw, 1rem);
+  margin-top: 0.3rem;
+}
+
+.seat-option {
+  position: relative;
+  display: grid;
+  align-content: start;
+  gap: 0.35rem;
+  padding: 1.1rem 1.1rem 1.2rem;
+  border: 1px solid var(--cream-faint);
+  cursor: pointer;
+  transition:
+    border-color 0.25s,
+    box-shadow 0.25s;
+}
+
+.seat-option--it {
+  background: var(--barolo);
+}
+
+.seat-option--jp {
+  background: var(--ink);
+}
+
+.seat-option--both {
+  background: linear-gradient(to right, var(--barolo) 50%, var(--ink) 50%);
+}
+
+.seat-option input {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 1.1rem;
+  height: 1.1rem;
+  margin: 0;
+  accent-color: var(--cream);
+}
+
+.seat-option__name {
+  padding-right: 1.75rem;
+  font-size: 1.2rem;
+  line-height: 1.2;
+}
+
+.seat-option--it .seat-option__name,
+.seat-option--both .seat-option__name {
+  font-family: var(--font-it);
+  font-style: italic;
+}
+
+.seat-option--jp .seat-option__name {
+  font-family: var(--font-jp);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.seat-option__detail {
+  color: var(--cream-muted);
+  font-size: var(--step--1);
+  line-height: 1.45;
+}
+
+.seat-option:hover {
+  border-color: var(--cream-muted);
+}
+
+.seat-option:has(input:checked) {
+  border-color: var(--cream);
+  box-shadow: inset 0 0 0 1px var(--cream);
+}
+
+.seat-option:has(input:focus-visible) {
+  outline: 2px solid var(--cream);
+  outline-offset: 3px;
+}
+
+.rfield--seating.has-error .seat-option {
+  border-color: var(--error-on-dark);
+}
+
+/* ── Submit ── */
+.rform__submit {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--cream-faint);
+}
+
+.rform__submit .button {
+  margin-top: 1rem;
+}
+
+.rform__submit-note {
+  margin-top: 1rem;
+  color: var(--cream-muted);
+  font-size: var(--step--1);
+}
+
+/* ─────────────────────────── Confirmation ─────────────────────────── */
+.rconfirm {
+  text-align: center;
+  animation: rconfirm-in 0.5s var(--ease-out);
+}
+
+.rconfirm:focus-visible {
+  outline: 2px solid var(--cream);
+  outline-offset: 3px;
+}
+
+.rconfirm__title {
+  font-family: var(--font-it);
+  font-style: italic;
+  font-weight: 400;
+  font-size: var(--step-4);
+  line-height: 1.05;
+}
+
+.rconfirm__demo {
+  margin-top: 0.75rem;
+  color: var(--cream-muted);
+  font-size: var(--step--1);
+}
+
+.rconfirm__details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: 1px;
+  margin: clamp(1.5rem, 3vw, 2.25rem) 0;
+  background: var(--cream-faint);
+  border: 1px solid var(--cream-faint);
+  text-align: left;
+}
+
+.rconfirm__details > div {
+  padding: 0.9rem 1rem;
+  background: var(--ink);
+}
+
+.rconfirm__details dt {
+  font-family: var(--font-jp);
+  font-size: var(--step--1);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--cream-muted);
+}
+
+.rconfirm__details dd {
+  margin: 0.3rem 0 0;
+  overflow-wrap: anywhere;
+}
+
+@keyframes rconfirm-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.75rem);
+  }
+}
+
+/* ─────────────────────────── Small screens ─────────────────────────── */
+@media (max-width: 47.99rem) {
+  .reserve[data-theme='both'] {
+    background: linear-gradient(to bottom, var(--barolo), var(--ink));
+  }
+
+  .rform,
+  .rconfirm {
+    padding: 1.25rem;
+  }
+
+  .seat-options,
+  .rform__row,
+  .rform__row--two {
+    grid-template-columns: 1fr;
+  }
+
+  .rform__submit .button {
+    width: 100%;
+  }
+}
+
+@media (min-width: 48rem) and (max-width: 63.99rem) {
+  .rform__row:not(.rform__row--two) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .rform__row:not(.rform__row--two) > :last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reserve,
+  .rfield__input,
+  .seat-option {
+    transition: none;
+  }
+
+  .rconfirm {
+    animation: none;
+  }
+}

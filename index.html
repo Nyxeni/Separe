@@ -1,0 +1,715 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Séparé · Italian and Japanese dining, Milano</title>
+    <meta
+      name="description"
+      content="Séparé is one restaurant with two kitchens: Sala Rossa, an Italian dining room, and Kuro, a ten-seat omakase counter. Via dei Due Mondi 12, Milano."
+    />
+    <meta name="theme-color" content="#5E1A22" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='16' height='32' fill='%235E1A22'/%3E%3Crect x='16' width='16' height='32' fill='%23000'/%3E%3Cpath d='M16 6l3 10-3 10-3-10z' fill='%23EFE3CF'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&display=swap"
+    />
+    <link rel="preload" as="image" href="/images/it-hero.jpg" />
+    <link rel="preload" as="image" href="/images/jp-hero.jpg" />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- ─────────────────────────── Navigation ─────────────────────────── -->
+    <header class="nav" data-solid="false">
+      <nav class="nav__inner" aria-label="Main">
+        <ul class="nav__links nav__links--it">
+          <li><a href="#italian">La Sala</a></li>
+          <li><a href="#japanese">Kuro</a></li>
+          <li><a href="#menu">Menu</a></li>
+        </ul>
+
+        <a class="nav__logo" href="#top" aria-label="Séparé, back to top">
+          <span class="nav__logo-it" aria-hidden="true">Séparé</span>
+          <span class="nav__logo-jp" aria-hidden="true">Séparé</span>
+        </a>
+
+        <ul class="nav__links nav__links--jp">
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#visit">Visit</a></li>
+          <li><a class="nav__reserve" href="#reserve">Reserve</a></li>
+        </ul>
+
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-sheet">
+          <span class="nav__toggle-lines" aria-hidden="true"></span>
+          <span class="nav__toggle-label">Menu</span>
+        </button>
+      </nav>
+
+      <div class="nav-sheet" id="nav-sheet" hidden>
+        <ul class="nav-sheet__half nav-sheet__half--it">
+          <li><a href="#italian">La Sala</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+        </ul>
+        <ul class="nav-sheet__half nav-sheet__half--jp">
+          <li><a href="#japanese">Kuro</a></li>
+          <li><a href="#visit">Visit</a></li>
+          <li><a href="#reserve">Reserve a table</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ─────────────────────────── 1 · Split hero ─────────────────────────── -->
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero__stage" style="--split: 50%" data-dominant="even" data-ready="false">
+          <!-- Japanese world sits underneath, full width -->
+          <div class="pane pane--jp" data-side="jp">
+            <img
+              class="pane__img"
+              src="/images/jp-hero.jpg"
+              width="1800"
+              height="1200"
+              alt="Nigiri laid out on a dark slate at the Kuro counter"
+              fetchpriority="high"
+            />
+            <div class="pane__shade" aria-hidden="true"></div>
+            <p class="pane__vertical" lang="ja" aria-hidden="true">鮨と麺</p>
+            <div class="pane__content">
+              <h2 class="pane__title">Ten seats, one knife.</h2>
+              <p class="pane__text">
+                An omakase counter of hinoki wood upstairs. Kenji Arimura serves eighteen courses of fish from the
+                morning boats, and closes every night with a bowl of shio ramen.
+              </p>
+              <a class="pane__cta" href="#japanese">Explore the counter</a>
+            </div>
+          </div>
+
+          <!-- Italian world on top, clipped at the divider -->
+          <div class="pane pane--it" data-side="it">
+            <img
+              class="pane__img"
+              src="/images/it-hero.jpg"
+              width="1800"
+              height="2250"
+              alt="Fresh tagliatelle on a floured wooden board in the Sala Rossa kitchen"
+              fetchpriority="high"
+            />
+            <div class="pane__shade" aria-hidden="true"></div>
+            <p class="pane__vertical" lang="it" aria-hidden="true">Sala Rossa</p>
+            <div class="pane__content">
+              <h2 class="pane__title">Slow fires, long tables.</h2>
+              <p class="pane__text">
+                Hand-rolled pasta, wood-fired ragù and Barolo by the glass in a red dining room on the ground floor,
+                where Chiara Bellandi cooks the way her grandmother did in Emilia.
+              </p>
+              <a class="pane__cta" href="#italian">Explore la cucina</a>
+            </div>
+          </div>
+
+          <h1 class="wordmark" id="hero-title">
+            <span class="visually-hidden">Séparé</span>
+            <span class="wordmark__face wordmark__face--it" aria-hidden="true">Séparé</span>
+            <span class="wordmark__face wordmark__face--jp" aria-hidden="true">Séparé</span>
+          </h1>
+          <p class="hero__place">
+            <span class="hero__place-it">Cucina italiana</span>
+            <span class="hero__place-jp" lang="ja">日本料理</span>
+            <span class="visually-hidden">Italian and Japanese kitchens, </span>
+            <span class="hero__city">Milano</span>
+          </p>
+
+          <div
+            class="divider"
+            role="slider"
+            tabindex="0"
+            aria-label="Divide the view between the Italian and Japanese kitchens"
+            aria-orientation="horizontal"
+            aria-valuemin="8"
+            aria-valuemax="92"
+            aria-valuenow="50"
+            aria-valuetext="Italian 50%, Japanese 50%"
+          >
+            <span class="divider__line" aria-hidden="true"></span>
+            <span class="divider__knob" aria-hidden="true">
+              <svg viewBox="0 0 40 16" width="40" height="16" focusable="false">
+                <path d="M7 3 2 8l5 5M33 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.4" />
+              </svg>
+            </span>
+          </div>
+
+          <p class="hero__hint" aria-hidden="true">Drag the line</p>
+        </div>
+      </section>
+
+      <!-- ─────────────────────────── 2 · Brand intro ─────────────────────────── -->
+      <section class="intro" id="intro" aria-labelledby="intro-title">
+        <div class="intro__seam" aria-hidden="true"></div>
+        <h2 class="intro__title" id="intro-title">
+          <span class="intro__title-it">Two worlds.</span>
+          <span class="intro__title-jp">One table.</span>
+        </h2>
+
+        <div class="intro__body">
+          <p class="intro__para intro__para--it">
+            Downstairs, a dining room the colour of Barolo, loud with families and the crackle of an oak-fired
+            oven. Plates arrive to be shared and nobody hurries you out.
+          </p>
+          <p class="intro__para intro__para--jp">
+            Upstairs, ten seats around a single plank of hinoki. The room is quiet enough to hear rice being
+            fanned. Each piece is placed in front of you and eaten at once.
+          </p>
+        </div>
+
+        <p class="intro__statement">
+          We built one restaurant with two kitchens because the two cuisines care about the same things: a short
+          list of excellent ingredients, the season, and the hands that prepare them.
+        </p>
+
+        <h3 class="visually-hidden">Ways to dine</h3>
+        <ul class="ways">
+          <li class="way way--it">
+            <h4 class="way__name">Sala Rossa</h4>
+            <p class="way__text">Italian à la carte for one to eight guests, at lunch and dinner.</p>
+            <p class="way__when">Ground floor. Tuesday to Sunday.</p>
+          </li>
+          <li class="way way--jp">
+            <h4 class="way__name"><span lang="ja" class="way__kanji">黒</span> Kuro</h4>
+            <p class="way__text">Eighteen-course omakase at the counter, for up to four guests.</p>
+            <p class="way__when">Upstairs. 18:30 and 21:00 seatings.</p>
+          </li>
+          <li class="way way--both">
+            <h4 class="way__name">One Table</h4>
+            <p class="way__text">
+              Seven courses that alternate between both kitchens, served to a single table in the room between
+              them.
+            </p>
+            <p class="way__when">Thursday to Saturday at 20:00.</p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- ─────────────────────────── 3 · Italian experience ─────────────────────────── -->
+      <section class="italian" id="italian" aria-labelledby="italian-title">
+        <div class="italian__lead">
+          <figure class="italian__main-img">
+            <img
+              src="/images/it-pasta-fresca.jpg"
+              width="1600"
+              height="1067"
+              loading="lazy"
+              alt="Hands cutting sheets of fresh egg pasta on a wooden board"
+            />
+          </figure>
+
+          <div class="italian__copy">
+            <h2 class="italian__title" id="italian-title">
+              Sala Rossa
+              <span class="italian__subtitle">The Italian dining room</span>
+            </h2>
+            <p>
+              Chiara Bellandi grew up above her grandmother's trattoria outside Modena, rolling sfoglia before she
+              could see over the counter. Her menu is short and changes with the market: pasta made every
+              morning, a ragù that cooks for seven hours beside the oven, and fish from Chioggia on the days it is
+              worth buying.
+            </p>
+            <p>
+              The room seats forty-two at walnut tables under a red lacquered ceiling. Order a little of
+              everything and share it.
+            </p>
+            <blockquote class="italian__quote">
+              <p>“If the flour, the eggs and the patience are good, the pasta does not need me.”</p>
+              <footer>Chiara Bellandi, chef of Sala Rossa</footer>
+            </blockquote>
+          </div>
+
+          <figure class="italian__fire">
+            <img
+              src="/images/kitchen-fire.jpg"
+              width="1400"
+              height="933"
+              loading="lazy"
+              alt="Flames rising from a pan on the kitchen range"
+            />
+          </figure>
+        </div>
+
+        <div class="italian__dishes">
+          <h3 class="italian__dishes-title">From Chiara's kitchen</h3>
+          <ol class="dish-list dish-list--it" role="list">
+            <li class="dish dish--tall">
+              <img src="/images/it-ragu.jpg" width="1100" height="1956" loading="lazy" alt="Tagliatelle with a dark, slow-cooked ragù" />
+              <div class="dish__text">
+                <h4 class="dish__name">Tagliatelle al ragù</h4>
+                <p class="dish__desc">Hand-cut egg pasta, seven-hour beef and pork ragù, Parmigiano aged 30 months.</p>
+                <p class="dish__price"><span class="visually-hidden">Price: </span>€24</p>
+              </div>
+            </li>
+            <li class="dish dish--square">
+              <img src="/images/it-vongole.jpg" width="1100" height="1100" loading="lazy" alt="Spaghetti with clams, parsley and olive oil" />
+              <div class="dish__text">
+                <h4 class="dish__name">Spaghetti alle vongole</h4>
+                <p class="dish__desc">Clams from the lagoon, white wine, garlic, parsley and Ligurian oil.</p>
+                <p class="dish__price"><span class="visually-hidden">Price: </span>€26</p>
+              </div>
+            </li>
+            <li class="dish dish--wide">
+              <img src="/images/it-risotto.jpg" width="1100" height="734" loading="lazy" alt="Golden saffron risotto in a shallow bowl" />
+              <div class="dish__text">
+                <h4 class="dish__name">Risotto allo zafferano</h4>
+                <p class="dish__desc">Carnaroli, Navelli saffron, bone-marrow butter. The Milanese classic.</p>
+                <p class="dish__price"><span class="visually-hidden">Price: </span>€28</p>
+              </div>
+            </li>
+            <li class="dish dish--tall">
+              <img src="/images/it-tiramisu.jpg" width="1100" height="1466" loading="lazy" alt="A portion of tiramisù dusted with cocoa" />
+              <div class="dish__text">
+                <h4 class="dish__name">Tiramisù della nonna</h4>
+                <p class="dish__desc">Savoiardi soaked in espresso, mascarpone whipped by hand, bitter cocoa.</p>
+                <p class="dish__price"><span class="visually-hidden">Price: </span>€12</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <aside class="italian__wine" aria-labelledby="wine-title">
+          <img src="/images/it-wine.jpg" width="1200" height="800" loading="lazy" alt="Red wine being poured into a glass" />
+          <div class="italian__wine-text">
+            <h3 id="wine-title">Barolo by the glass</h3>
+            <p>
+              Our cellar holds 340 Italian wines. Every evening we open two older vintages of Barolo and pour them
+              by the glass until the bottles are empty.
+            </p>
+          </div>
+        </aside>
+      </section>
+
+      <!-- ─────────────────────────── 4 · Japanese experience ─────────────────────────── -->
+      <section class="japanese" id="japanese" aria-labelledby="japanese-title">
+        <div class="japanese__head">
+          <p class="japanese__kanji" lang="ja" aria-hidden="true">黒</p>
+          <h2 class="japanese__title" id="japanese-title">
+            Kuro
+            <span class="japanese__subtitle">The omakase counter</span>
+          </h2>
+          <div class="japanese__copy">
+            <p>
+              Kenji Arimura trained for eleven years in Kanazawa before opening a counter of his own. At Kuro he
+              cooks for ten guests a night at each seating, and decides the menu that afternoon once he has seen
+              the fish.
+            </p>
+            <p>
+              Rice is seasoned with red vinegar and served at body temperature. There is no menu to choose from.
+              Tell us what you do not eat and leave the rest to him.
+            </p>
+          </div>
+        </div>
+
+        <figure class="japanese__chef">
+          <img
+            src="/images/jp-chef.jpg"
+            width="1600"
+            height="1067"
+            loading="lazy"
+            alt="A sushi chef shaping nigiri behind the counter"
+          />
+          <figcaption lang="ja" aria-hidden="true">おまかせ</figcaption>
+        </figure>
+
+        <div class="japanese__courses">
+          <h3 class="japanese__courses-title">Through the evening</h3>
+          <ol class="course-list" role="list">
+            <li class="course">
+              <img src="/images/jp-nigiri-lift.jpg" width="1100" height="733" loading="lazy" alt="A piece of otoro nigiri lifted with chopsticks" />
+              <div class="course__text">
+                <p class="course__jp" lang="ja">大トロ握り</p>
+                <h4 class="course__name">Otoro nigiri</h4>
+                <p class="course__desc">Bluefin belly, brushed with nikiri and pressed onto warm red-vinegar rice.</p>
+              </div>
+            </li>
+            <li class="course">
+              <img src="/images/jp-chirashi.jpg" width="1100" height="734" loading="lazy" alt="A bowl of chirashi with sliced raw fish over rice" />
+              <div class="course__text">
+                <p class="course__jp" lang="ja">ちらし</p>
+                <h4 class="course__name">Chirashi</h4>
+                <p class="course__desc">The day's cuts scattered over rice, with ikura and shredded shiso.</p>
+              </div>
+            </li>
+            <li class="course course--tall">
+              <img src="/images/jp-maki.jpg" width="1100" height="1650" loading="lazy" alt="Sliced maki rolls arranged on a plate" />
+              <div class="course__text">
+                <p class="course__jp" lang="ja">巻物</p>
+                <h4 class="course__name">Maki</h4>
+                <p class="course__desc">Hand-rolled at the counter in toasted nori, eaten the moment it is passed to you.</p>
+              </div>
+            </li>
+            <li class="course course--close">
+              <img src="/images/jp-ramen.jpg" width="1100" height="769" loading="lazy" alt="A bowl of clear shio ramen with sliced pork and spring onion" />
+              <div class="course__text">
+                <p class="course__jp" lang="ja">塩ラーメン</p>
+                <h4 class="course__name">Shio ramen, to close</h4>
+                <p class="course__desc">A small bowl of clear chicken and kombu broth with thin noodles. Every guest, every night.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="japanese__price">
+          <p class="japanese__price-line">
+            <span class="japanese__price-label">Omakase, eighteen courses</span>
+            <span class="japanese__price-value">€145</span>
+          </p>
+          <p class="japanese__price-note">Sake pairing €70. Seatings at 18:30 and 21:00, Tuesday to Saturday. Sunday lunch at 13:00.</p>
+        </div>
+      </section>
+
+      <!-- ─────────────────────────── 5 · Featured menu ─────────────────────────── -->
+      <section class="menu" id="menu" aria-labelledby="menu-title">
+        <h2 class="visually-hidden" id="menu-title">Menu</h2>
+
+        <div class="menu__spread">
+          <article class="menu__page menu__page--it" aria-labelledby="menu-it-title">
+            <header class="menu__page-head">
+              <h3 id="menu-it-title">La Sala</h3>
+              <p>Lunch and dinner, ground floor</p>
+            </header>
+
+            <div class="menu__group">
+              <h4>Antipasti</h4>
+              <dl class="menu__items">
+                <div class="menu__item"><dt>Vitello tonnato</dt><dd class="menu__desc">Rosé veal, tuna and caper cream</dd><dd class="menu__price">€16</dd></div>
+                <div class="menu__item"><dt>Burrata di Andria</dt><dd class="menu__desc">Roasted datterini, basil oil</dd><dd class="menu__price">€15</dd></div>
+                <div class="menu__item"><dt>Carpaccio di manzo</dt><dd class="menu__desc">Piedmontese beef, rocket, aged Parmigiano</dd><dd class="menu__price">€18</dd></div>
+              </dl>
+            </div>
+
+            <div class="menu__group">
+              <h4>Primi</h4>
+              <dl class="menu__items">
+                <div class="menu__item"><dt>Tagliatelle al ragù</dt><dd class="menu__desc">Seven-hour beef and pork ragù</dd><dd class="menu__price">€24</dd></div>
+                <div class="menu__item"><dt>Cacio e pepe</dt><dd class="menu__desc">Tonnarelli, Pecorino Romano, Tellicherry pepper</dd><dd class="menu__price">€19</dd></div>
+                <div class="menu__item"><dt>Spaghetti alle vongole</dt><dd class="menu__desc">Lagoon clams, white wine, parsley</dd><dd class="menu__price">€26</dd></div>
+                <div class="menu__item"><dt>Risotto allo zafferano</dt><dd class="menu__desc">Navelli saffron, bone-marrow butter</dd><dd class="menu__price">€28</dd></div>
+              </dl>
+            </div>
+
+            <div class="menu__group">
+              <h4>Secondi</h4>
+              <dl class="menu__items">
+                <div class="menu__item"><dt>Ossobuco alla milanese</dt><dd class="menu__desc">Gremolata, saffron risotto</dd><dd class="menu__price">€36</dd></div>
+                <div class="menu__item"><dt>Branzino al forno</dt><dd class="menu__desc">Wood-oven sea bass, lemon, fennel</dd><dd class="menu__price">€32</dd></div>
+              </dl>
+            </div>
+
+            <div class="menu__group">
+              <h4>Dolci</h4>
+              <dl class="menu__items">
+                <div class="menu__item"><dt>Tiramisù della nonna</dt><dd class="menu__desc">Espresso, mascarpone, cocoa</dd><dd class="menu__price">€12</dd></div>
+                <div class="menu__item"><dt>Panna cotta</dt><dd class="menu__desc">Vanilla, aged balsamic, wild strawberries</dd><dd class="menu__price">€11</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="menu__page menu__page--jp" aria-labelledby="menu-jp-title">
+            <header class="menu__page-head">
+              <h3 id="menu-jp-title">Kuro <span lang="ja">黒</span></h3>
+              <p>The counter, upstairs</p>
+            </header>
+
+            <div class="menu__group menu__group--feature">
+              <h4>Omakase</h4>
+              <dl class="menu__items">
+                <div class="menu__item"><dt>Eighteen courses</dt><dd class="menu__desc">Chef's choice from the morning's fish</dd><dd class="menu__price">€145</dd></div>
+                <div class="menu__item"><dt>Sake pairing</dt><dd class="menu__desc">Six junmai and ginjo pours</dd><dd class="menu__price">€70</dd></div>
+              </dl>
+            </div>
+
+            <div class="menu__group">
+              <h4>Sunday lunch, à la carte</h4>
+              <dl class="menu__items">
+                <div class="menu__item"><dt>Shio ramen <span class="menu__jp" lang="ja">塩ラーメン</span></dt><dd class="menu__desc">Chicken and kombu broth, chashu</dd><dd class="menu__price">€22</dd></div>
+                <div class="menu__item"><dt>Chirashi <span class="menu__jp" lang="ja">ちらし</span></dt><dd class="menu__desc">The day's cuts over seasoned rice</dd><dd class="menu__price">€34</dd></div>
+                <div class="menu__item"><dt>Maki <span class="menu__jp" lang="ja">巻物</span></dt><dd class="menu__desc">Three hand rolls, toasted nori</dd><dd class="menu__price">€26</dd></div>
+                <div class="menu__item"><dt>Otoro nigiri, two pieces <span class="menu__jp" lang="ja">大トロ</span></dt><dd class="menu__desc">Bluefin belly, nikiri</dd><dd class="menu__price">€18</dd></div>
+                <div class="menu__item"><dt>Agedashi tofu <span class="menu__jp" lang="ja">揚げ出し豆腐</span></dt><dd class="menu__desc">Dashi, grated daikon, bonito</dd><dd class="menu__price">€12</dd></div>
+                <div class="menu__item"><dt>Hojicha pudding <span class="menu__jp" lang="ja">ほうじ茶プリン</span></dt><dd class="menu__desc">Roasted green tea, kuromitsu</dd><dd class="menu__price">€10</dd></div>
+              </dl>
+            </div>
+          </article>
+        </div>
+
+        <article class="menu__onetable" aria-labelledby="menu-onetable-title">
+          <header class="menu__onetable-head">
+            <h3 id="menu-onetable-title">One Table</h3>
+            <p>Seven courses, alternating kitchens. Thursday to Saturday at 20:00, for two to six guests.</p>
+          </header>
+          <ol class="onetable-courses">
+            <li class="onetable-course onetable-course--jp"><span class="onetable-course__n" aria-hidden="true">I</span><span>Kombu-cured sea bream, yuzu</span></li>
+            <li class="onetable-course onetable-course--it"><span class="onetable-course__n" aria-hidden="true">II</span><span>Burrata, roasted datterini</span></li>
+            <li class="onetable-course onetable-course--jp"><span class="onetable-course__n" aria-hidden="true">III</span><span>Otoro nigiri</span></li>
+            <li class="onetable-course onetable-course--it"><span class="onetable-course__n" aria-hidden="true">IV</span><span>Tagliatelle al ragù</span></li>
+            <li class="onetable-course onetable-course--jp"><span class="onetable-course__n" aria-hidden="true">V</span><span>Charcoal-grilled wagyu, wasabi</span></li>
+            <li class="onetable-course onetable-course--it"><span class="onetable-course__n" aria-hidden="true">VI</span><span>Risotto allo zafferano</span></li>
+            <li class="onetable-course onetable-course--both"><span class="onetable-course__n" aria-hidden="true">VII</span><span>Hojicha tiramisù</span></li>
+          </ol>
+          <p class="menu__onetable-price">
+            <span>€120 per guest</span>
+            <span>Wine and sake pairing €65</span>
+          </p>
+        </article>
+
+        <p class="menu__note">Menus change with the season. Tell us about allergies when you book and both kitchens will adapt.</p>
+      </section>
+
+      <!-- ─────────────────────────── 6 · Atmosphere / gallery ─────────────────────────── -->
+      <section class="gallery" id="gallery" aria-labelledby="gallery-title">
+        <div class="gallery__head">
+          <h2 class="gallery__title" id="gallery-title">The rooms</h2>
+          <p>Candlelight and walnut downstairs, slate and hinoki above. Select a photo to see it larger.</p>
+        </div>
+
+        <ul class="mosaic" role="list">
+          <li class="mosaic__item mosaic__item--a">
+            <button type="button" class="mosaic__btn" data-index="0">
+              <img src="/images/it-table.jpg" width="1400" height="933" loading="lazy" alt="A long table set for dinner in Sala Rossa" />
+            </button>
+            <p class="mosaic__caption">Sala Rossa, set for Saturday</p>
+          </li>
+          <li class="mosaic__item mosaic__item--b">
+            <button type="button" class="mosaic__btn" data-index="1">
+              <img src="/images/plating.jpg" width="1400" height="2100" loading="lazy" alt="A chef plating a dish with tweezers" />
+            </button>
+            <p class="mosaic__caption">Plating at the pass</p>
+          </li>
+          <li class="mosaic__item mosaic__item--c">
+            <button type="button" class="mosaic__btn" data-index="2">
+              <img src="/images/jp-slate.jpg" width="1400" height="933" loading="lazy" alt="Sushi on a dark slate plate" />
+            </button>
+            <p class="mosaic__caption">Kuro, the first course</p>
+          </li>
+          <li class="mosaic__item mosaic__item--d">
+            <button type="button" class="mosaic__btn" data-index="3">
+              <img src="/images/it-candlelight.jpg" width="1400" height="933" loading="lazy" alt="Glasses and candles on a dinner table" />
+            </button>
+            <p class="mosaic__caption">Candlelight downstairs</p>
+          </li>
+          <li class="mosaic__item mosaic__item--e">
+            <button type="button" class="mosaic__btn" data-index="4">
+              <img src="/images/jp-noodles.jpg" width="1100" height="1650" loading="lazy" alt="Noodles lifted from a bowl with chopsticks" />
+            </button>
+            <p class="mosaic__caption">The closing bowl</p>
+          </li>
+          <li class="mosaic__item mosaic__item--f">
+            <button type="button" class="mosaic__btn" data-index="5">
+              <img src="/images/kyoto.jpg" width="1400" height="934" loading="lazy" alt="A quiet street of wooden houses in Kyoto" />
+            </button>
+            <p class="mosaic__caption">Kyoto, where the counter's wood was cut</p>
+          </li>
+          <li class="mosaic__item mosaic__item--g">
+            <button type="button" class="mosaic__btn" data-index="6">
+              <img src="/images/it-cacio.jpg" width="1100" height="734" loading="lazy" alt="A plate of cacio e pepe with cracked black pepper" />
+            </button>
+            <p class="mosaic__caption">Cacio e pepe</p>
+          </li>
+          <li class="mosaic__item mosaic__item--h">
+            <button type="button" class="mosaic__btn" data-index="7">
+              <img src="/images/jp-board.jpg" width="1100" height="733" loading="lazy" alt="An assortment of nigiri on a wooden board" />
+            </button>
+            <p class="mosaic__caption">The hinoki board</p>
+          </li>
+        </ul>
+
+        <dialog class="lightbox" aria-label="Photo viewer">
+          <figure class="lightbox__figure">
+            <img class="lightbox__img" src="" alt="" />
+            <figcaption class="lightbox__caption">
+              <span class="lightbox__text"></span>
+              <span class="lightbox__count"></span>
+            </figcaption>
+          </figure>
+          <button type="button" class="lightbox__btn lightbox__prev" aria-label="Previous photo">
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M15 4 7 12l8 8" fill="none" stroke="currentColor" stroke-width="1.5" /></svg>
+          </button>
+          <button type="button" class="lightbox__btn lightbox__next" aria-label="Next photo">
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="m9 4 8 8-8 8" fill="none" stroke="currentColor" stroke-width="1.5" /></svg>
+          </button>
+          <button type="button" class="lightbox__close" aria-label="Close photo viewer">Close</button>
+        </dialog>
+      </section>
+
+      <!-- ─────────────────────────── 7 · Reservation ─────────────────────────── -->
+      <section class="reserve" id="reserve" aria-labelledby="reserve-title" data-theme="none">
+        <div class="reserve__intro">
+          <h2 class="reserve__title" id="reserve-title">Reserve a table</h2>
+          <p>
+            Choose a room first. The dates, times and party sizes on offer change with it: Kuro has two fixed
+            seatings and One Table runs only Thursday to Saturday.
+          </p>
+          <p class="reserve__demo" role="note">
+            <strong>This is a demo.</strong> Séparé is a fictional restaurant. The form checks your details but
+            does not send them anywhere, and no table will be booked.
+          </p>
+          <p class="reserve__groups">For nine or more guests, or to take over Sala Rossa, write to us at events@separe.example.</p>
+        </div>
+
+        <form class="rform" novalidate>
+          <div class="rform__summary" tabindex="-1" hidden>
+            <h3 class="rform__summary-title">Check these details</h3>
+            <ul class="rform__summary-list"></ul>
+          </div>
+
+          <fieldset class="rfield rfield--seating" data-field="seating">
+            <legend class="rfield__label">Where would you like to sit?</legend>
+            <div class="seat-options">
+              <label class="seat-option seat-option--it">
+                <input type="radio" name="seating" value="sala" aria-describedby="seating-error" />
+                <span class="seat-option__name">Sala Rossa</span>
+                <span class="seat-option__detail">Italian dining room, ground floor. 1 to 8 guests.</span>
+              </label>
+              <label class="seat-option seat-option--jp">
+                <input type="radio" name="seating" value="kuro" aria-describedby="seating-error" />
+                <span class="seat-option__name">Kuro counter</span>
+                <span class="seat-option__detail">Omakase upstairs, 18:30 or 21:00. 1 to 4 guests.</span>
+              </label>
+              <label class="seat-option seat-option--both">
+                <input type="radio" name="seating" value="onetable" aria-describedby="seating-error" />
+                <span class="seat-option__name">One Table</span>
+                <span class="seat-option__detail">Both kitchens, Thursday to Saturday at 20:00. 2 to 6 guests.</span>
+              </label>
+            </div>
+            <p class="rfield__error" id="seating-error" aria-live="polite"></p>
+          </fieldset>
+
+          <div class="rform__row">
+            <div class="rfield" data-field="date">
+              <label class="rfield__label" for="r-date">Date</label>
+              <input class="rfield__input" id="r-date" name="date" type="date" required aria-describedby="date-hint date-error" />
+              <p class="rfield__hint" id="date-hint">Closed on Mondays. Up to 90 days ahead.</p>
+              <p class="rfield__error" id="date-error" aria-live="polite"></p>
+            </div>
+
+            <div class="rfield" data-field="time">
+              <label class="rfield__label" for="r-time">Time</label>
+              <select class="rfield__input" id="r-time" name="time" required aria-describedby="time-hint time-error" disabled>
+                <option value="">Choose a room and date first</option>
+              </select>
+              <p class="rfield__hint" id="time-hint">Bookings close one hour before.</p>
+              <p class="rfield__error" id="time-error" aria-live="polite"></p>
+            </div>
+
+            <div class="rfield" data-field="guests">
+              <label class="rfield__label" for="r-guests">Guests</label>
+              <select class="rfield__input" id="r-guests" name="guests" required aria-describedby="guests-error">
+                <option value="">Number of guests</option>
+              </select>
+              <p class="rfield__error" id="guests-error" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="rform__row rform__row--two">
+            <div class="rfield" data-field="name">
+              <label class="rfield__label" for="r-name">Name</label>
+              <input class="rfield__input" id="r-name" name="name" type="text" autocomplete="name" required aria-describedby="name-error" />
+              <p class="rfield__error" id="name-error" aria-live="polite"></p>
+            </div>
+            <div class="rfield" data-field="email">
+              <label class="rfield__label" for="r-email">Email</label>
+              <input class="rfield__input" id="r-email" name="email" type="email" autocomplete="email" required aria-describedby="email-error" />
+              <p class="rfield__error" id="email-error" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="rform__row rform__row--two">
+            <div class="rfield" data-field="phone">
+              <label class="rfield__label" for="r-phone">Phone <span class="rfield__optional">(optional)</span></label>
+              <input class="rfield__input" id="r-phone" name="phone" type="tel" autocomplete="tel" aria-describedby="phone-error" />
+              <p class="rfield__error" id="phone-error" aria-live="polite"></p>
+            </div>
+            <div class="rfield" data-field="notes">
+              <label class="rfield__label" for="r-notes">Allergies or occasion <span class="rfield__optional">(optional)</span></label>
+              <textarea class="rfield__input" id="r-notes" name="notes" rows="3" maxlength="600" aria-describedby="notes-count notes-error"></textarea>
+              <p class="rfield__hint" id="notes-count" aria-live="polite">0 of 500 characters</p>
+              <p class="rfield__error" id="notes-error" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="rform__submit">
+            <button class="button button--solid" type="submit">Request a table</button>
+            <p class="rform__submit-note">Demo only. Nothing is sent.</p>
+          </div>
+        </form>
+
+        <div class="rconfirm" tabindex="-1" hidden aria-live="polite">
+          <h3 class="rconfirm__title">Your request is ready</h3>
+          <p class="rconfirm__demo">
+            This is a demo, so no table has been booked and nothing was sent. At a real restaurant, this is where
+            you would receive a confirmation by email.
+          </p>
+          <dl class="rconfirm__details"></dl>
+          <button class="button button--line rconfirm__again" type="button">Start a new request</button>
+        </div>
+      </section>
+
+      <!-- ─────────────────────────── 8 · Location and hours ─────────────────────────── -->
+      <section class="visit" id="visit" aria-labelledby="visit-title">
+        <h2 class="visit__title" id="visit-title">Visit</h2>
+
+        <div class="visit__grid">
+          <div class="visit__block">
+            <h3>Address</h3>
+            <address>
+              Via dei Due Mondi 12<br />
+              20121 Milano, Italy
+            </address>
+            <p class="visit__directions">Five minutes on foot from Moscova, on the M2 line. Sala Rossa is through the red door, Kuro up the stairs on the left.</p>
+          </div>
+
+          <div class="visit__block">
+            <h3>Contact</h3>
+            <p><a href="tel:+390255501880">+39 02 5550 1880</a></p>
+            <p><a href="mailto:tavola@separe.example">tavola@separe.example</a></p>
+            <p class="visit__directions">We answer the phone from 11:00 to 18:00, Tuesday to Sunday.</p>
+          </div>
+
+          <div class="visit__block visit__block--hours">
+            <h3>Hours</h3>
+            <table class="hours">
+              <caption class="visually-hidden">Opening hours</caption>
+              <thead>
+                <tr><th scope="col">Day</th><th scope="col">Lunch</th><th scope="col">Dinner</th></tr>
+              </thead>
+              <tbody>
+                <tr data-day="2"><th scope="row">Tuesday</th><td>Closed</td><td>18:30–23:00</td></tr>
+                <tr data-day="3"><th scope="row">Wednesday</th><td>Closed</td><td>18:30–23:00</td></tr>
+                <tr data-day="4"><th scope="row">Thursday</th><td>Closed</td><td>18:30–23:00</td></tr>
+                <tr data-day="5"><th scope="row">Friday</th><td>12:30–15:00</td><td>18:30–23:30</td></tr>
+                <tr data-day="6"><th scope="row">Saturday</th><td>12:30–15:00</td><td>18:30–23:30</td></tr>
+                <tr data-day="0"><th scope="row">Sunday</th><td>12:30–15:30</td><td>Closed</td></tr>
+                <tr data-day="1" class="hours__closed"><th scope="row">Monday</th><td colspan="2">Closed all day</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__mark" aria-hidden="true">
+        <span class="footer__mark-it">Séparé</span>
+        <span class="footer__mark-jp">Séparé</span>
+      </div>
+      <div class="footer__cols">
+        <p>Via dei Due Mondi 12, 20121 Milano</p>
+        <p>
+          A design concept. Séparé, its chefs and its bookings are fictional.
+          Photography: <a href="https://unsplash.com" rel="noopener">Unsplash</a>.
+        </p>
+        <p><a href="#top">Back to the top</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

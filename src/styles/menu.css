@@ -1,0 +1,311 @@
+/* ─────────────────────────── Menu ───────────────────────────
+   An open menu: the Italian page on paper, the Japanese page on black,
+   then One Table across both, course by course alternating faces. */
+
+.menu {
+  padding: var(--section-pad) var(--gutter);
+  background: var(--ink-soft);
+}
+
+.menu__spread {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  max-width: 80rem;
+  margin-inline: auto;
+  box-shadow: 0 2rem 4rem rgb(0 0 0 / 0.45);
+}
+
+.menu__page {
+  padding: clamp(2rem, 5vw, 4.5rem);
+}
+
+.menu__page--it {
+  background: var(--paper);
+  color: var(--text-on-paper);
+  font-family: var(--font-it);
+}
+
+.menu__page--jp {
+  background: var(--ink);
+  color: var(--cream);
+  font-family: var(--font-jp);
+  border: 1px solid var(--cream-faint);
+  border-left: 0;
+}
+
+.menu__page-head {
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid currentColor;
+}
+
+.menu__page-head h3 {
+  font-weight: 400;
+  font-size: var(--step-4);
+  line-height: 1;
+}
+
+.menu__page--it .menu__page-head h3 {
+  font-style: italic;
+  font-variation-settings: 'opsz' 96;
+}
+
+.menu__page--jp .menu__page-head h3 {
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.menu__page-head p {
+  margin-top: 0.6rem;
+  font-size: 0.95rem;
+}
+
+.menu__page--it .menu__page-head p {
+  color: var(--muted-on-paper);
+  font-style: italic;
+}
+
+.menu__page--jp .menu__page-head p {
+  color: var(--cream-muted);
+  font-weight: 300;
+}
+
+/* ── Groups ── */
+.menu__group + .menu__group {
+  margin-top: clamp(1.75rem, 3.5vw, 2.5rem);
+}
+
+.menu__group h4 {
+  margin-bottom: 0.9rem;
+  font-family: var(--font-jp);
+  font-size: var(--step--1);
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.menu__page--it .menu__group h4 {
+  color: var(--barolo);
+}
+
+.menu__page--jp .menu__group h4 {
+  color: var(--cream-muted);
+}
+
+.menu__group--feature {
+  padding: 1.25rem;
+  border: 1px solid var(--cream-faint);
+}
+
+.menu__items {
+  display: grid;
+  gap: 1rem;
+}
+
+.menu__item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.15rem 1.25rem;
+  align-items: baseline;
+}
+
+.menu__item dt {
+  font-size: 1.1rem;
+  line-height: 1.3;
+}
+
+.menu__page--it .menu__item dt {
+  font-style: italic;
+}
+
+.menu__page--jp .menu__item dt {
+  font-weight: 500;
+  font-size: 1rem;
+  letter-spacing: 0.03em;
+}
+
+.menu__jp {
+  margin-right: 0.6em;
+  font-weight: 500;
+  color: var(--cream-muted);
+}
+
+.menu__desc {
+  grid-column: 1;
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+.menu__page--it .menu__desc {
+  color: var(--muted-on-paper);
+}
+
+.menu__page--jp .menu__desc {
+  color: var(--cream-muted);
+  font-weight: 300;
+}
+
+.menu__price {
+  grid-column: 2;
+  grid-row: 1;
+  font-family: var(--font-jp);
+  font-size: 0.92rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ─────────────────────────── One Table ─────────────────────────── */
+.menu__onetable {
+  max-width: 80rem;
+  margin: clamp(3rem, 7vw, 5rem) auto 0;
+  padding: clamp(2rem, 5vw, 4rem);
+  background: linear-gradient(to right, var(--barolo) 50%, var(--ink) 50%);
+  border: 1px solid var(--cream-faint);
+}
+
+.menu__onetable-head {
+  max-width: 40rem;
+  margin: 0 auto clamp(2rem, 4vw, 3rem);
+  text-align: center;
+}
+
+.menu__onetable-head h3 {
+  font-family: var(--font-it);
+  font-style: italic;
+  font-weight: 400;
+  font-size: var(--step-4);
+  line-height: 1;
+}
+
+.menu__onetable-head p {
+  margin-top: 0.75rem;
+  color: var(--cream-muted);
+}
+
+.onetable-courses {
+  display: grid;
+  gap: 0;
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.onetable-course {
+  display: grid;
+  grid-template-columns: 3.5rem 1fr;
+  align-items: baseline;
+  gap: 1rem;
+  padding-block: 0.9rem;
+  border-top: 1px solid var(--cream-faint);
+}
+
+.onetable-course:last-child {
+  border-bottom: 1px solid var(--cream-faint);
+}
+
+.onetable-course__n {
+  font-family: var(--font-it);
+  font-style: italic;
+  font-size: 1.05rem;
+  color: var(--cream-muted);
+}
+
+.onetable-course--it {
+  font-family: var(--font-it);
+  font-style: italic;
+  font-size: 1.15rem;
+}
+
+.onetable-course--jp {
+  font-family: var(--font-jp);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+/* Italian courses lean left, Japanese courses lean right */
+.onetable-course--it > span:last-child {
+  text-align: left;
+}
+
+.onetable-course--jp > span:last-child {
+  text-align: right;
+}
+
+.onetable-course--both > span:last-child {
+  text-align: center;
+  font-family: var(--font-it);
+  font-style: italic;
+  font-size: 1.2rem;
+}
+
+.menu__onetable-price {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.5rem;
+  margin-top: clamp(1.5rem, 3vw, 2.25rem);
+  text-align: center;
+}
+
+.menu__onetable-price span:first-child {
+  font-family: var(--font-it);
+  font-style: italic;
+  font-size: var(--step-2);
+}
+
+.menu__onetable-price span:last-child {
+  align-self: center;
+  color: var(--cream-muted);
+  font-size: 0.92rem;
+}
+
+.menu__note {
+  max-width: 40rem;
+  margin: 2rem auto 0;
+  text-align: center;
+  color: var(--cream-muted);
+  font-size: var(--step--1);
+}
+
+/* ─────────────────────────── Small screens ─────────────────────────── */
+@media (max-width: 47.99rem) {
+  .menu {
+    padding-inline: 0;
+  }
+
+  .menu__spread {
+    grid-template-columns: 1fr;
+  }
+
+  .menu__page {
+    padding: 2rem var(--gutter);
+  }
+
+  .menu__page--jp {
+    border: 0;
+  }
+
+  .menu__group--feature {
+    padding: 1rem;
+  }
+
+  .menu__onetable {
+    margin-inline: var(--gutter);
+    padding: 2rem 1.25rem;
+    background: linear-gradient(to bottom, var(--barolo), var(--ink));
+  }
+
+  .onetable-course {
+    grid-template-columns: 2.5rem 1fr;
+  }
+
+  .onetable-course > span:last-child {
+    text-align: left !important;
+  }
+
+  .menu__note {
+    padding-inline: var(--gutter);
+  }
+}

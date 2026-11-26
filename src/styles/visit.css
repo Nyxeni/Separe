@@ -1,0 +1,226 @@
+/* ─────────────────────────── Visit ───────────────────────────
+   Address, contact and hours. Today's row in the table is lit in barolo. */
+
+.visit {
+  padding: var(--section-pad) var(--gutter);
+  background: var(--ink);
+}
+
+.visit__title {
+  max-width: 80rem;
+  margin: 0 auto clamp(2rem, 5vw, 3.5rem);
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--cream-faint);
+  font-family: var(--font-it);
+  font-style: italic;
+  font-weight: 400;
+  font-size: var(--step-5);
+  font-variation-settings: 'opsz' 96;
+  line-height: 1;
+}
+
+.visit__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.4fr;
+  gap: clamp(2rem, 4vw, 4rem);
+  max-width: 80rem;
+  margin-inline: auto;
+}
+
+.visit__block {
+  display: grid;
+  align-content: start;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.visit__block h3 {
+  margin-bottom: 0.25rem;
+  font-family: var(--font-jp);
+  font-size: var(--step--1);
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--cream-muted);
+}
+
+.visit__block address {
+  font-family: var(--font-it);
+  font-style: italic;
+  font-size: var(--step-2);
+  line-height: 1.25;
+}
+
+.visit__block a {
+  text-underline-offset: 0.25em;
+  text-decoration-thickness: 1px;
+  overflow-wrap: anywhere;
+}
+
+.visit__block a:hover {
+  text-decoration-thickness: 2px;
+}
+
+.visit__block p:not(.visit__directions) {
+  font-family: var(--font-jp);
+  font-size: var(--step-1);
+  font-weight: 500;
+  letter-spacing: 0.03em;
+}
+
+.visit__directions {
+  max-width: 26rem;
+  color: var(--cream-muted);
+  font-size: var(--step--1);
+  line-height: 1.55;
+}
+
+/* ── Hours ── */
+.hours {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-jp);
+  font-variant-numeric: tabular-nums;
+}
+
+.hours th,
+.hours td {
+  padding: 0.6rem 0.75rem;
+  border-bottom: 1px solid var(--cream-faint);
+  text-align: left;
+  font-weight: 400;
+}
+
+.hours th:first-child,
+.hours td:first-child {
+  padding-left: 0;
+}
+
+.hours thead th {
+  padding-top: 0;
+  font-size: var(--step--1);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--cream-muted);
+}
+
+.hours tbody th {
+  font-weight: 500;
+}
+
+.hours__closed th,
+.hours__closed td {
+  color: var(--cream-muted);
+}
+
+.hours tr.is-today th,
+.hours tr.is-today td {
+  background: var(--barolo);
+  color: var(--cream);
+}
+
+.hours tr.is-today th {
+  padding-left: 0.75rem;
+  box-shadow: inset 3px 0 0 var(--cream);
+}
+
+.hours tr.is-today th::after {
+  content: 'Today';
+  margin-left: 0.6em;
+  font-family: var(--font-it);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 0.88em;
+  letter-spacing: 0;
+  color: var(--cream-muted);
+}
+
+/* ─────────────────────────── Footer ─────────────────────────── */
+.footer {
+  padding: clamp(3rem, 7vw, 5rem) var(--gutter) clamp(1.5rem, 3vw, 2rem);
+  background: var(--ink-soft);
+  border-top: 1px solid var(--cream-faint);
+}
+
+/* The name split down the middle: Bodoni on the left, Zen Kaku on the right */
+.footer__mark {
+  display: grid;
+  justify-content: center;
+  max-width: 80rem;
+  margin: 0 auto clamp(2rem, 5vw, 3.5rem);
+  font-size: clamp(3.5rem, 15vw, 12rem);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.footer__mark-it,
+.footer__mark-jp {
+  grid-area: 1 / 1;
+}
+
+.footer__mark-it {
+  font-family: var(--font-it);
+  font-style: italic;
+  font-variation-settings: 'opsz' 96;
+  clip-path: inset(-0.2em 50% -0.2em 0);
+}
+
+.footer__mark-jp {
+  font-family: var(--font-jp);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  clip-path: inset(-0.2em 0 -0.2em 50%);
+}
+
+.footer__cols {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--cream-faint);
+  color: var(--cream-muted);
+  font-size: var(--step--1);
+}
+
+.footer__cols p {
+  max-width: 32rem;
+}
+
+.footer__cols a {
+  color: var(--cream);
+  text-underline-offset: 0.25em;
+}
+
+/* ─────────────────────────── Small screens ─────────────────────────── */
+@media (max-width: 47.99rem) {
+  .visit__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hours {
+    font-size: 0.9rem;
+  }
+
+  .hours th,
+  .hours td {
+    padding-inline: 0.5rem;
+  }
+
+  .footer__cols {
+    flex-direction: column;
+  }
+}
+
+@media (min-width: 48rem) and (max-width: 63.99rem) {
+  .visit__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .visit__block--hours {
+    grid-column: 1 / -1;
+  }
+}
